@@ -1,94 +1,77 @@
-# Viduth Ishara - Premium Portfolio
+# Viduth Ishara Portfolio
 
-A world-class premium portfolio website for Viduth Ishara, Data Scientist & AI Engineer.
+A modern, premium personal portfolio built with Next.js, TypeScript, and Tailwind CSS to showcase projects, publications, technical strengths, and contact information in a polished, performance-focused experience.
 
-## 🚀 Technologies
+## Tech Stack
 
-- **Next.js 15** (App Router)
-- **React 19**
-- **TypeScript**
-- **Tailwind CSS 3.4+**
-- **Framer Motion 12**
-- **Lucide Icons**
+- Next.js 15 (App Router)
+- React 19
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Lucide React
 
-## 🎨 Design
+## Highlights
 
-- Dark luxury theme with metallic gold (#D4AF37) and deep red (#C62828)
-- Apple × Ferrari × MIT AI Lab inspired aesthetics
-- Fully responsive and SEO optimized
-- Premium animations and interactions
+- Premium responsive design with smooth UI animations
+- Structured sections for projects, skills, enterprise case studies, and publications
+- SEO-ready layout and metadata configuration
+- Reusable component architecture for easy content updates
 
-## 📦 Installation
+## Getting Started
+
+### 1) Install Dependencies
 
 ```bash
-# Install dependencies
 npm install
+```
 
-# Run development server
+### 2) Run Development Server
+
+```bash
 npm run dev
-
-# Build for production
-npm run build
-
-# Start production server
-npm start
 ```
 
-## 🌐 Development
+Then open [http://localhost:3000](http://localhost:3000).
 
-Open [http://localhost:3000](http://localhost:3000) in your browser to see the website.
+## Available Scripts
 
-## 📂 Project Structure
-
-```
-├── app/
-│   ├── layout.tsx       # Root layout with fonts and metadata
-│   ├── page.tsx         # Home page with all sections
-│   └── globals.css      # Global styles
-├── components/
-│   ├── Navbar.tsx       # Sticky navigation
-│   ├── Hero.tsx         # Hero section with AI visuals
-│   ├── FeaturedProjects.tsx  # Project cards
-│   ├── About.tsx        # About section
-│   ├── Skills.tsx       # Skills grid
-│   ├── EnterpriseCases.tsx   # Enterprise solutions
-│   ├── Publications.tsx # Research timeline
-│   ├── Testimonial.tsx  # Testimonial card
-│   ├── Contact.tsx      # Contact section
-│   └── Footer.tsx       # Footer
-├── lib/
-│   └── utils.ts         # Utility functions
-└── tailwind.config.ts   # Tailwind configuration
+```bash
+npm run dev      # Start development server
+npm run build    # Build for production
+npm run start    # Run production build
+npm run lint     # Run lint checks
 ```
 
-## ✨ Features
+## Project Structure
 
-- **Hero Section**: Premium hero with animated AI neural network visualization
-- **Featured Projects**: Interactive project cards with hover effects
-- **About**: Professional introduction with expertise highlights
-- **Skills**: Categorized technical skills grid
-- **Enterprise Cases**: Business impact showcase
-- **Publications**: Research timeline
-- **Testimonial**: Gold-bordered quote card
-- **Contact**: Multiple contact methods with strong CTA
+```text
+app/                 # App Router pages and global styling
+components/          # Reusable UI sections and feature blocks
+data/                # Static structured project data
+lib/                 # Shared utility helpers
+public/              # Static assets
+```
 
-## 🎯 Performance
+## Customization Guide
 
-- Optimized for Lighthouse scores
-- Smooth 60fps animations
-- Lazy loading and code splitting
-- SEO optimized with metadata
+- Update hero and personal intro content in `components/Hero.tsx` and `components/About.tsx`
+- Edit featured work details in `components/FeaturedProjects.tsx` and `data/projects.ts`
+- Adjust skill categories in `components/Skills.tsx`
+- Update contact details in `components/Contact.tsx`
+- Tune theme and design tokens in `tailwind.config.ts` and `app/globals.css`
 
-## 📝 Customization
+## Deployment
 
-Update content in component files:
-- Personal info: `components/Hero.tsx`
-- Projects: `components/FeaturedProjects.tsx`
-- Skills: `components/Skills.tsx`
-- Contact: `components/Contact.tsx`
+This project is ready to deploy on Vercel or any platform that supports Next.js applications.
 
-Update theme colors in `tailwind.config.ts`.
+Recommended flow:
 
-## 📄 License
+1. Push to GitHub
+2. Import repository into Vercel
+3. Configure environment variables (if needed)
+4. Deploy
 
-© 2025 Viduth Ishara. All rights reserved.
+## License
+
+This project is intended for personal portfolio use.
